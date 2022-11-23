@@ -1,7 +1,6 @@
 # Syntax
 ***
 ## Vector Creation
-***
 Vector Creation
 ```js
 var vector = new Vector(1, 2, 3);
@@ -15,7 +14,6 @@ vector.yz();
 ```
 ***
 ## Math Functions
-***
 Addition/Subtraction/Multiplication/Division
 ```js
 vectorA.add(vectorB);
@@ -61,7 +59,6 @@ vec3A.reflect(vec3Normal);
 ```
 ***
 ## Non-Math Functions
-***
 Vector To Array
 ```js
 vector.toArray();
