@@ -8,9 +8,9 @@ var vector = new Vector(1, 2, 3);
 ***
 Swizzling (Supports Number, Vector2, and Vector3 outputs)
 ```js
-vector.xyx();
-vector.xxx();
-vector.yz();
+vector.xyx;
+vector.xxx;
+vector.yz;
 vector.x
 ```
 ***
@@ -21,6 +21,7 @@ vectorA.add(vectorB);
 vectorA.sub(vectorB); // .subtract
 vectorA.mul(vectorB); // .multiply
 vectorA.div(vectorB); // .divide
+vectorA.exp(vectorB); // .pow
 ```
 ***
 Scalar Multiplication
