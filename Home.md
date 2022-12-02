@@ -3,13 +3,13 @@
 ## Vector Creation
 Vector Creation
 ```js
-var vector = new Vector(1, 2, 3);
+var vector = new Vector3(1, 2, 3); // Can be Vector2, 3, & 4
 ```
 ***
 Swizzling (Supports Number, Vector2, and Vector3 outputs)
 ```js
 vector.xyx;
-vector.xxx;
+vector.xxxz;
 vector.yz;
 vector.x
 ```
@@ -78,6 +78,6 @@ vector.set(1, 2, 3);
 ***
 Array to vector
 ```js
-array.toVector(); // Note: Outputs error if Array length is not equal to 2 or 3
+array.toVector(); // Note: Outputs error if Array length is not equal to 2, 3 or 4
 ```
 ***
