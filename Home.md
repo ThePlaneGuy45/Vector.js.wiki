@@ -11,7 +11,7 @@ Swizzling (Supports Number, Vector2, Vector3, and Vector4 outputs)
 vector.xyx;
 vector.xxxz;
 vector.yz;
-vector.x
+vector.x;
 ```
 ***
 ## Math Functions
