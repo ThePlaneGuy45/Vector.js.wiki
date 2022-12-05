@@ -6,7 +6,7 @@ Vector Creation
 var vector = new Vector3(1, 2, 3); // Can be Vector2, 3, & 4
 ```
 ***
-Swizzling (Supports Number, Vector2, and Vector3 outputs)
+Swizzling (Supports Number, Vector2, Vector3, and Vector4 outputs)
 ```js
 vector.xyx;
 vector.xxxz;
