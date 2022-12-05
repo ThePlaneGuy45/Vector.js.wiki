@@ -50,12 +50,12 @@ Linear Interpolation
 vectorA.lerp(vectorB, t); // .interpolate | Note: t is a number between 0 and 1
 ```
 ***
-Cross Products (Vector3 ONLY)
+Cross Products (Vector3 & Vector4 ONLY)
 ```js
 vec3A.cross(vec3B);
 ```
 ***
-Reflection
+Reflection (Vector3 & Vector4 ONLY)
 ```js
 vec3A.reflect(vec3Normal);
 ```
